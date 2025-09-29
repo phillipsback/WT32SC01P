@@ -1,0 +1,17 @@
+{
+  "name": "WT32SC01P",
+  "description": "An ESP32 Arduino board",
+  "keywords": "WT32SC01P",
+  "authors": {
+    "name": "Lilygo",
+    "url": "http://www.Lilygo.cc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/m5stack/M5AtomS3.git"
+  },
+  "version": "0.0.1",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "headers": "WT32SC01P.h"
+}
